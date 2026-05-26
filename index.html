@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Ferdinan Ari Atmaja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hero-bg"></div>
+
+<nav id="navbar">
+  <div class="nav-logo">FA.</div>
+  <div class="nav-links">
+    <a href="#about">Tentang</a>
+    <a href="#experience">Karir</a>
+    <a href="#portfolio">Portofolio</a>
+    <a href="#contact" class="btn btn-outline" style="padding:.5rem 1.2rem;font-size:.78rem">Hubungi</a>
+    <button class="theme-btn" id="themeBtn" title="Toggle tema" aria-label="Toggle theme">☀️</button>
+  </div>
+
+  <div style="display:flex;align-items:center;gap:.75rem">
+    <button class="theme-btn" id="themeBtnMobile" aria-label="Toggle theme">☀️</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about"      onclick="this.closest('.mobile-nav').classList.remove('open')">Tentang</a>
+  <a href="#skills"     onclick="this.closest('.mobile-nav').classList.remove('open')">Keahlian</a>
+  <a href="#experience" onclick="this.closest('.mobile-nav').classList.remove('open')">Karir</a>
+  <a href="#portfolio"  onclick="this.closest('.mobile-nav').classList.remove('open')">Portofolio</a>
+  <a href="#contact"    onclick="this.closest('.mobile-nav').classList.remove('open')">Hubungi</a>
+</div>
+
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <p class="hero-eyebrow reveal">
+          <span class="status-badge">
+            <span class="status-dot"></span>
+            Tersedia untuk Kolaborasi   
+          </span>
+        </p>
+        <h1 class="hero-name reveal">
+          Ferdinan Ari<br><em>Atmaja</em>
+        </h1>
+        <div class="typing-wrap reveal">
+          <span id="typed-text"></span><span class="typing-cursor"></span>
+        </div>
+        <div class="hero-cta stagger">
+
+        <a href="#contact" class="btn btn-primary">
+          Hubungi Saya
+        </a>
+
+        <a href="#portfolio" class="btn btn-outline">
+          Lihat Karya
+        </a>
+
+      </div>
+      </div>
+     <div class="hero-avatar-wrap">
+  
+  <div class="hero-avatar reveal">
+    <div class="avatar-ring"></div>
+    <div class="avatar-ring-2"></div>
+
+    <img 
+      src="assets/avatar.jpg" 
+      alt="Avatar"
+      class="avatar-img"
+    >
+
+    <div class="avatar-badge avatar-badge-1">
+      <span class="badge-num">1+</span>
+      <span>Years Experience</span>
+    </div>
+
+    <div class="avatar-badge avatar-badge-2">
+      <span class="badge-num">5+</span>
+      <span>Projects Done</span>
+    </div>
+
+  </div>
+
+</div>
+    </div>
+
+    <div class="stats-grid stagger">
+      <div class="stat-item">
+        <span class="stat-num" data-count="1">0</span>
+        <span class="stat-label">Tahun Pengalaman</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="5">0</span>
+        <span class="stat-label">Proyek Selesai</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="5">0</span>
+        <span class="stat-label">Klien Puas</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="5">0</span>
+        <span class="stat-label">Penghargaan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div>
+      <p class="section-label reveal">Tentang Saya</p>
+      <h2 class="section-title reveal">Desainer &amp;<br><em>Pengembang Kreatif</em></h2>
+      <div class="about-body stagger">
+        <p>Saya adalah seorang <strong>UI/UX Designer</strong>  dengan semangat membangun pengalaman digital yang bermakna dan elegan.</p>
+        <p>Dengan latar belakang di bidang desain visual dan rekayasa perangkat lunak, saya menjembatani estetika dan fungsionalitas — menghasilkan produk yang tidak hanya indah, tetapi juga bekerja dengan sempurna.</p>
+       </div>
+    </div>
+    <div>
+      <p class="section-label reveal">Keahlian Teknis</p>
+      <div class="skills-grid stagger" id="skills-container">
+        <div class="skill-row">
+          <div class="skill-meta"><span class="skill-name">UI/UX Design</span><span class="skill-pct">92%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta"><span class="skill-name">HTML/CSS</span><span class="skill-pct">88%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta"><span class="skill-name">Designer</span><span class="skill-pct">84%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="84"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta"><span class="skill-name">Figma / Prototyping</span><span class="skill-pct">95%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="95"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <p class="section-label reveal">Perjalanan Karir</p>
+    <h2 class="section-title reveal">Pengalaman <em>Kerja</em></h2>
+    <div class="timeline stagger">
+      <div class="timeline-item">
+        <div class="timeline-date">2019 — Sekarang</div>
+        <div class="timeline-role">Owner</div>
+        <div class="timeline-company">MARVEL TEROP, GRESIK</div>
+        <p class="timeline-desc">Memimpin dan memonitoring tim untuk Pemasangan mulai dari deal dengan user sampai acara selesai.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2020 — 2020</div>
+        <div class="timeline-role">Desaign Grafis</div>
+        <div class="timeline-company">HORISON GKB, Gresik</div>
+        <p class="timeline-desc">Membuat design untuk persiapan acara dan dokumentasi visual untuk klient.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2026 — 2026</div>
+        <div class="timeline-role">IT Developer</div>
+        <div class="timeline-company">Magang</div>
+        <p class="timeline-desc">Mengelola hardware dan melakukan maintenance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="container">
+    <p class="section-label reveal">Karya Pilihan</p>
+    <h2 class="section-title reveal"><em>Portofolio</em></h2>
+    <div class="portfolio-grid stagger">
+
+      <div class="card">
+        <div class="card-thumb">
+          <img src="assets/projek1.png" alt="Furniture Web Design Preview" class="card-thumb-img" />
+          <div class="card-thumb-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tag">UI Design · 2024</div>
+          <div class="card-title">Furniture Web Design</div>
+          <p class="card-desc">Desain website toko furnitur modern dengan tampilan elegan, katalog produk yang rapi, dan pengalaman belanja yang nyaman.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag-pill">Figma</span>
+          <span class="tag-pill">UI/UX</span>
+          <span class="tag-pill">Web Design</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-thumb">
+          <img src="assets/projek2.png" alt="Cafe Finder Web Design Preview" class="card-thumb-img" />
+          <div class="card-thumb-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tag">UI Design · 2023</div>
+          <div class="card-title">Cafe Finder Web</div>
+          <p class="card-desc">Desain platform pencari kedai kopi terdekat dengan fitur filter lokasi, ulasan pengguna, dan tampilan menu yang menarik.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag-pill">Figma</span>
+          <span class="tag-pill">UI/UX</span>
+          <span class="tag-pill">Web Design</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-thumb">
+          <img src="assets/projek3.png" alt="Absensi App Mobile Design Preview" class="card-thumb-img" />
+          <div class="card-thumb-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tag">Mobile Design · 2023</div>
+          <div class="card-title">Absensi App</div>
+          <p class="card-desc">Desain aplikasi absensi mobile untuk karyawan dengan fitur check-in/out, rekap kehadiran, dan notifikasi pengingat harian.</p>
+        </div>
+        <div class="card-footer">
+          <span class="tag-pill">Figma</span>
+          <span class="tag-pill">Mobile UI</span>
+          <span class="tag-pill">UI/UX</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="inner reveal">
+      <p class="section-label">Hubungi Saya</p>
+      <h2 class="section-title">Mari <em>Berkolaborasi</em></h2>
+      <p style="color:var(--muted);font-size:.95rem;line-height:1.8">
+        Terbuka untuk proyek freelance, peluang penuh-waktu, atau sekadar ngobrol seputar desain dan teknologi. Jangan ragu untuk menghubungi.
+      </p>
+      <div class="contact-links stagger">
+        <a class="contact-link" href="mailto:ferdinan.atmaja21@student.uisi.ac.id">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          ferdinan.atmaja21@student.uisi.ac.id
+        </a>
+        <a class="contact-link" 
+         href="https://www.linkedin.com/in/ferdinan-ari-atmaja-sisforuisi">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a 
+        class="contact-link" 
+        href="https://github.com/Ariatmaja17" 
+        target="_blank" 
+        rel="noopener noreferrer"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+        </svg>
+        GitHub
+      </a>
+      </div>
+      <div style="margin-top:3rem">
+
+  <a 
+    href="assets/cv.pdf"
+    download
+    class="btn btn-primary"
+    style="margin:0 auto; display:flex; width:fit-content;"
+  >
+    Unduh CV (PDF)
+  </a>
+
+</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">FA.</div>
+      <div class="footer-links">
+        <a href="#about">Tentang</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <p class="footer-copy">© 2026 Ferdinan Ari Atmaja</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+
+</body>
+</html>
